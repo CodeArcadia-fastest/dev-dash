@@ -1,0 +1,10 @@
+[
+  {
+    "text": "Разобраться с багом в API",
+    "done": false
+  },
+  {
+    "text": "Задеплоить staging",
+    "done": true
+  }
+]
